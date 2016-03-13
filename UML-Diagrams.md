@@ -1,1 +1,2 @@
-Click [here](https://github.com/gr3ysky/cooperate/blob/master/docs/Diagrams.pdf) to see uml diagrams.
+## Login Sequence Diagram
+[Go](https://github.com/gr3ysky/cooperate/blob/master/docs/diagrams/LoginSequenceDiagram.pdf)
